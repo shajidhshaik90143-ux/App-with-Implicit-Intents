@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App name -->
+    <string name="app_name">Implicit Intents App</string>
+
+    <!-- Button texts (FIXES YOUR ERROR) -->
+    <string name="share_text">Share Text</string>
+    <string name="open_website">Open Website</string>
+    <string name="send_email">Send Email</string>
+
+    <!-- Messages used in MainActivity -->
+    <string name="share_message">
+        Hello! This text is shared using implicit intent.
+    </string>
+
+    <string name="share_via">Share via</string>
+
+    <string name="website_url">https://www.google.com</string>
+
+    <string name="email_uri">mailto:example@gmail.com</string>
+    <string name="email_subject">Implicit Intent Demo</string>
+    <string name="email_body">
+        This email is sent using implicit intent.
+    </string>
+
+</resources>
